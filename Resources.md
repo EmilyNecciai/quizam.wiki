@@ -1,0 +1,1 @@
+- [Note2Know Wireframes and Data Schemas](https://docs.google.com/presentation/d/e/2PACX-1vS0-NuT0zybBFq4EbrSUaR4RJtQbDbt0MhoH3qPTjYhXJtjKOKH7fTyIQWCU6Npv3GiDuVzPMufxaPu/pub?start=false&loop=false&delayms=3000)
