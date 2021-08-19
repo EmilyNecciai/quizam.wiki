@@ -2,7 +2,7 @@ Welcome to the project-1 wiki!
 
 # Git Commands & Workflow
 1. Get most recent code
-`git pull origin develop`
+`git pull origin main`
 
 2. Create a new branch
 `git checkout –b branchName`
@@ -28,10 +28,9 @@ Note: DO NOT PUSH DIRECTLY TO OR EDIT THE `main` BRANCH. CREATE YOUR OWN BRANCH 
 
 9. Create a PR in the repo from your branch. 
 
-10. Compare to develop. 
+10. Compare to `main`. 
 
 11. Request approval. 
 
-12. Merge with develop. 
+12. Merge with `main`. 
 
-> Eventually, the develop branch will be merged to main, which will update our Heroku instance. 
